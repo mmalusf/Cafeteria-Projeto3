@@ -357,13 +357,9 @@
           </div>
         </div>
         <main class="col-md-9 ms-sm-auto col-lg-10 px-md-4">
-          <div
-            class="d-flex justify-content-between flex-wrap flex-md-nowrap align-items-center pt-3 pb-2 mb-3 border-bottom"
-          >
-            <h1 class="h2">CRUD: Cafeteria</h1>
-            
+          <div class="d-flex justify-content-between flex-wrap flex-md-nowrap align-items-center pt-3 pb-2 mb-3 border-bottom">
+            <h1 class="h2">CRUD: Cafeteria</h1>  
           </div>
-          
           <div class="table-responsive small">
             <p>
               Gerencie os produtos, clientes, funcionários e pedidos da cafeteria
@@ -373,25 +369,6 @@
               O Sistema está sendo desenvolvido seguindo o padrão 
               DAO (Data Access Object.)
             </p>
-            <div class="row g-4 mt-2">
-
-            <div class="col-md-4">
-                <div class="card p-3">
-                    <div class="card-body">
-                        <h5 class="card-title">
-                            <i class="bi bi-people-fill"></i> Clientes
-                        </h5>
-                        <p class="card-text">
-                            Consulte e gerencie os clientes cadastrados.
-                        </p>
-                        <a href="../cliente/" class="btn btn-primary">
-                            Acessar
-                        </a>
-                    </div>
-                </div>
-            </div>
-
-        </div>
           </div>
         </main>
       </div>
