@@ -295,7 +295,7 @@
       <a
         class="navbar-brand col-md-3 col-lg-2 me-0 px-3 fs-6 text-white"
         href="#"
-        >Company name</a
+        >Cafeteria</a
       >
       <ul class="navbar-nav flex-row d-md-none">
         <li class="nav-item text-nowrap">
@@ -351,7 +351,7 @@
           >
             <div class="offcanvas-header">
               <h5 class="offcanvas-title" id="sidebarMenuLabel">
-                Company name
+                Cafeteria
               </h5>
               <button
                 type="button"
@@ -422,8 +422,11 @@
 
           
 
-               <button type="submit" class="btn btn-primary">Cadastrar Pedido</button>
-               <a href="index.php" class="btn btn-secondary">Voltar</a>
+               <div class="form-group">
+                    <input type="reset" value="Limpar" class="btn">
+                    <input type="submit" value="Salvar" class="btn btn-info">
+                </div>
+               
            </form>
           </div>
         </main>

@@ -10,7 +10,7 @@
 <!doctype html>
 <html lang="pt-br" data-bs-theme="auto">
   <head>
-    <link rel="stylesheet" href="../css/style.css">
+    <link href="../css/style.css">
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
     <meta name="description" content="" />
@@ -296,7 +296,7 @@
       <a
         class="navbar-brand col-md-3 col-lg-2 me-0 px-3 fs-6 text-white"
         href="#"
-        >Company name</a
+        >Cafeteria</a
       >
       <ul class="navbar-nav flex-row d-md-none">
         <li class="nav-item text-nowrap">
@@ -352,7 +352,7 @@
           >
             <div class="offcanvas-header">
               <h5 class="offcanvas-title" id="sidebarMenuLabel">
-                Company name
+                Cafeteria
               </h5>
               <button
                 type="button"
@@ -375,7 +375,7 @@
             
           </div>
           <p>
-            <a href="create.php">Novo Pedido</a>
+            <a href="create.php" class="btn btn-primary"><i class="bi bi-plus-circle"></i> Novo Pedido</a>
           </p>
           
           <div class="table-responsive small">
@@ -398,7 +398,7 @@
                         <td>
                           <a title="Editar" href="edit.php?id=<?= $pedido->getIdPedido() ?>"><i class="bi bi-pencil-fill"></i></a>
                           <a title="Excluir" class="link-danger" href="destroy.php?id=<?= $pedido->getIdPedido() ?>"><i class="bi bi-trash3-fill"></i></a>
-                          <a title="Adicionar" href="produtos.php?id=<?= $pedido->getIdPedido() ?>"><i class="bi bi-plus-circle"></i></a>
+                          <a title="Adicionar Produto ao Pedido" href="produtos.php?idPedido=<?= $pedido->getIdPedido() ?>"><i class="bi bi-plus-circle"></i></a>
                         </td>
                     </tr>
                 <?php endforeach ?>

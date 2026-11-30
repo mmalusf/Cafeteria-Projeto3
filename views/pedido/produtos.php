@@ -21,7 +21,7 @@
       content="Mark Otto, Jacob Thornton, and Bootstrap contributors"
     />
     <meta name="generator" content="Astro v5.13.2" />
-    <title>Dashboard Template · Bootstrap v5.3</title>
+    <title>Adicionar Produtos ao Pedido</title>
     <link
       rel="canonical"
       href="https://getbootstrap.com/docs/5.3/examples/dashboard/"
@@ -298,7 +298,7 @@
       <a
         class="navbar-brand col-md-3 col-lg-2 me-0 px-3 fs-6 text-white"
         href="#"
-        >Company name</a
+        >Cafetria</a
       >
       <ul class="navbar-nav flex-row d-md-none">
         <li class="nav-item text-nowrap">
@@ -344,25 +344,13 @@
     <div class="container-fluid">
       <div class="row">
         <div
-          class="sidebar border border-right col-md-3 col-lg-2 p-0 bg-body-tertiary"
-        >
-          <div
-            class="offcanvas-md offcanvas-end bg-body-tertiary"
-            tabindex="-1"
-            id="sidebarMenu"
-            aria-labelledby="sidebarMenuLabel"
-          >
+          class="sidebar border border-right col-md-3 col-lg-2 p-0 bg-body-tertiary">
+          <div class="offcanvas-md offcanvas-end bg-body-tertiary" tabindex="-1" id="sidebarMenu" aria-labelledby="sidebarMenuLabel">
             <div class="offcanvas-header">
               <h5 class="offcanvas-title" id="sidebarMenuLabel">
-                Company name
+                Cafeteria
               </h5>
-              <button
-                type="button"
-                class="btn-close"
-                data-bs-dismiss="offcanvas"
-                data-bs-target="#sidebarMenu"
-                aria-label="Close"
-              ></button>
+              <button type="button" class="btn-close" data-bs-dismiss="offcanvas" data-bs-target="#sidebarMenu" aria-label="Close"></button>
             </div>
             
             <?php include "../menu/navbar.php" ?>
@@ -371,10 +359,8 @@
         </div>
         <main class="col-md-9 ms-sm-auto col-lg-10 px-md-4">
           <div
-            class="d-flex justify-content-between flex-wrap flex-md-nowrap align-items-center pt-3 pb-2 mb-3 border-bottom"
-          >
-            <h1 class="h2">Adicionar Produtos ao Pedido</h1>
-            
+            class="d-flex justify-content-between flex-wrap flex-md-nowrap align-items-center pt-3 pb-2 mb-3 border-bottom">
+            <h1 class="h2">Adicionar Produtos ao Pedido</h1> 
           </div>
           
           <div class="table-responsive small">
@@ -393,7 +379,7 @@
                         <td><?= $produto->getPreco_produto() ?></td>
                         <td><?= $produto->getIdtipo_produto()->getDescricao() ?></td>
                         <td>
-                            <a title="Adicionar" href="../produto_has_pedido/quantidade.php?idPedido=<?= $idPedido ?>&idProduto=<?= $produto->getIdProduto() ?>">
+                            <a title="Adicionar Produto" href="../produto_has_pedido/quantidade.php?idPedido=<?= $idPedido ?>&idProduto=<?= $produto->getIdProduto() ?>">
                              <i class="bi bi-plus-circle"></i>
                             </a>
                         </td>
