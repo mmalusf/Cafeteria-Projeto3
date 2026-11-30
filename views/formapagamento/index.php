@@ -295,7 +295,7 @@
       <a
         class="navbar-brand col-md-3 col-lg-2 me-0 px-3 fs-6 text-white"
         href="#"
-        >Company name</a
+        >Cafeteria</a
       >
       <ul class="navbar-nav flex-row d-md-none">
         <li class="nav-item text-nowrap">
@@ -351,7 +351,7 @@
           >
             <div class="offcanvas-header">
               <h5 class="offcanvas-title" id="sidebarMenuLabel">
-                Company name
+                Cafeteria
               </h5>
               <button
                 type="button"
@@ -374,7 +374,7 @@
             
           </div>
           <p>
-            <a href="create.php">Nova Forma de Pagamento</a>
+            <a href="create.php" class="btn btn-primary"><i class="bi bi-plus-circle"></i> Nova Forma de Pagamento</a>
           </p>
           
           <div class="table-responsive small">
