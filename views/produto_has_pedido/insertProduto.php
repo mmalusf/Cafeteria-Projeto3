@@ -16,9 +16,6 @@
     //Invocar o método create
     $dao->create($produtohpedido);
 
-    // Redirecionar para os produtos do pedido
-    header("Location: ../pedido/produtos.php?id=" . $_POST['idPedido']);
-
     //Redirecionar para o index (comentar caso de tudo errado)
     header("Location: index.php");
 ?>
