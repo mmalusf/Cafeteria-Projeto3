@@ -395,10 +395,10 @@
                         <td><?= $cliente->getCpf_Cliente() ?></td>
                         <td><?= $cliente->getEndereco() ?></td>
                         <td>
-                          <a title="Editar" class="btn btn-sm btn-warning" href="edit.php?id=<?= $cliente->getIdCliente() ?>">
+                          <a title="Editar" class="btn-acao" href="edit.php?id=<?= $cliente->getIdCliente() ?>">
                            <i class="bi bi-pencil-fill"></i>
                           </a>
-                          <a title="Excluir" class="btn btn-sm btn-danger" href="destroy.php?id=<?= $cliente->getIdCliente() ?>">
+                          <a title="Excluir" class="link-danger" href="destroy.php?id=<?= $cliente->getIdCliente() ?>">
                            <i class="bi bi-trash3-fill"></i>
                           </a>
                         </td>
