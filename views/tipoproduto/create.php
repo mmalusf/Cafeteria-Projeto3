@@ -9,7 +9,7 @@
       content="Mark Otto, Jacob Thornton, and Bootstrap contributors"
     />
     <meta name="generator" content="Astro v5.13.2" />
-    <title>Dashboard Template · Bootstrap v5.3</title>
+    <title>Cadastrar Tipo de Produto</title>
     <link
       rel="canonical"
       href="https://getbootstrap.com/docs/5.3/examples/dashboard/"
@@ -285,7 +285,7 @@
       <a
         class="navbar-brand col-md-3 col-lg-2 me-0 px-3 fs-6 text-white"
         href="#"
-        >Company name</a
+        >Cafeteria</a
       >
       <ul class="navbar-nav flex-row d-md-none">
         <li class="nav-item text-nowrap">
@@ -341,7 +341,7 @@
           >
             <div class="offcanvas-header">
               <h5 class="offcanvas-title" id="sidebarMenuLabel">
-                Company name
+                Cafeteria
               </h5>
               <button
                 type="button"
@@ -367,7 +367,7 @@
           <div class="table-responsive small">
             <form action="insert.php" method="post">
                 <div class="form-group">
-                    <label for="nome">Descrição</label>
+                    <label for="nome">Tipo Produto</label>
                     <input type="text" name="descricao" class="form-control">
                 </div>
                 <div class="form-group">
