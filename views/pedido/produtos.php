@@ -3,7 +3,7 @@
    require "../../autoload.php";
 
    //Receber o ID do Pedido
-   $idPedido = $_GET['id'];
+   $idPedido = $_GET['idPedido'];
 
    //Instanciar um objeto da classe DAO 
    $dao = new ProdutoDAO();
